@@ -25,8 +25,6 @@ Repository contents:
   TROPIC01 to build an hardware-backed key vault with support for FIDO2,
   TOTP, SSH/GPG keys and regular passwords. Also does badge functionally:
   nametag and vCard sharing.
-- [xmr-cdc-badge](https://codeberg.org/telliandev/xmr-cdc-badge) - A Monero
-  hardware wallet running on the CDC Badge. Built with PlatformIO.
 - [cdc-badge-esphome](https://github.com/gretel/cdc-badge-esphome) - Port of
   [ESPHome](https://esphome.io). Turns the badge into a smart home device
   connected to [Home Assistant](https://www.home-assistant.io).
